@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: spring-gemini-ai
+
+  ai:
+    model:
+      chat: google-genai
+    google:
+      genai:
+        chat:
+          options:
+            model: gemini-2.0-flash
+        api-key: redacted
+
+server:
+    port: 9191
